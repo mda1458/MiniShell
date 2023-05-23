@@ -1,4 +1,5 @@
-.vscode/
 mvCompile.sh
 minishell
 log.txt
+config.bat
+node_modules
